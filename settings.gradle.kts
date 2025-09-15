@@ -1,0 +1,1 @@
+rootProject.name = "java_example_25_09"
